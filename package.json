@@ -1,0 +1,32 @@
+{
+  "name": "opencode-kcp-updater",
+  "version": "0.1.0",
+  "description": "Auto-updates knowledge.yaml when significant workspace changes are detected",
+  "main": "dist/index.js",
+  "exports": {
+    ".": {
+      "require": "./dist/index.js",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "bun build index.ts --outdir dist --target bun --external @opencode-ai/plugin --external @opencode-ai/sdk --minify",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": ["opencode", "kcp", "knowledge", "auto-update"],
+  "license": "MIT",
+  "devDependencies": {
+    "@opencode-ai/plugin": "*",
+    "@opencode-ai/sdk": "*",
+    "@types/node": "*",
+    "js-yaml": "*",
+    "typescript": "*",
+    "zod": "*"
+  },
+  "peerDependencies": {
+    "@opencode-ai/plugin": ">=0.1.0"
+  },
+  "dependencies": {
+    "js-yaml": "^4.1.0"
+  }
+}

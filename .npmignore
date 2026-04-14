@@ -1,0 +1,8 @@
+index.ts
+test.js
+*.ts
+tsconfig.json
+.gitignore
+.npmignore
+.DS_Store
+*.log
